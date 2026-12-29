@@ -39,7 +39,7 @@ Ditemukan 24 data gaji tidak valid yang perlu dicek.
 
 ## Bantuan AI
 
-Proyek ini dikerjakan dengan panduan AI (Claude) untuk mempercepat proses belajar: pemilihan langkah, rumus, teks memo dan presentasi, penyiapan file Excel awal, serta penyusunan README. Eksekusi di Excel, Word, dan PowerPoint Online dilakukan secara mandiri.
+Proyek ini dikerjakan dengan bantuan AI (Claude) untuk mempercepat proses belajar: pemilihan langkah, rumus, teks memo dan presentasi, penyiapan file Excel awal, serta penyusunan README. Eksekusi di Excel, Word, dan PowerPoint Online dilakukan secara mandiri.
 
 ## Batasan
 
